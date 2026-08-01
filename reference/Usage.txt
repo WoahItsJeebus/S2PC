@@ -1,0 +1,1 @@
+This folder houses any assets mainly used for referencing. Sometimes a mod might be in here that has useful functions, pointers, etc.
